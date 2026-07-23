@@ -1,0 +1,7 @@
+{
+  "category.bouncing_steve": "Bouncing Steve",
+  "key.bouncing_steve.resync": "Resync beat start",
+  "key.bouncing_steve.toggle": "Toggle effect",
+  "key.bouncing_steve.bpm_down": "Decrease BPM by 1",
+  "key.bouncing_steve.bpm_up": "Increase BPM by 1"
+}

@@ -1,0 +1,21 @@
+Bouncing Steve validation
+==========================
+Date: 2026-07-24
+Target: Minecraft Java Edition 1.21.1 / Java 21 / Fabric
+
+Verified before the initial public GitHub publication:
+- Source JSON files parse successfully.
+- The Gradle Wrapper JAR SHA-256 is:
+  497c8c2a7e5031f6aa847f88104aa80a93532ec32ee17bdb8d1d2f67a194a9c7
+- `gradlew.bat clean build --warning-mode all` completed successfully with
+  Temurin JDK 21.0.11.
+- The installable artifact is `build/libs/bouncing-steve-1.0.0.jar`.
+- The artifact contains the `bouncing_steve` Fabric metadata, renamed Java
+  packages, Mixin configuration, English and Korean translations, and the
+  GPL-3.0 license text.
+- The embedded JAR license matches the repository's `LICENSE` file.
+- Animation values remain within the source-defined bounds:
+  Y scale 0.62..1.13, X/Z scale 0.94..1.75, lift 0..0.10 blocks.
+
+Manual in-game rendering and key-binding behavior should also be checked
+before publishing a binary release.

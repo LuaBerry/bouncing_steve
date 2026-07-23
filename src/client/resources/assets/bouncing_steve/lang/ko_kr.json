@@ -1,0 +1,7 @@
+{
+  "category.bouncing_steve": "Bouncing Steve",
+  "key.bouncing_steve.resync": "박자 시작점 다시 맞추기",
+  "key.bouncing_steve.toggle": "효과 켜기/끄기",
+  "key.bouncing_steve.bpm_down": "BPM 1 낮추기",
+  "key.bouncing_steve.bpm_up": "BPM 1 높이기"
+}
